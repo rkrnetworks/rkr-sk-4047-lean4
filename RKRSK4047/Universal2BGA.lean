@@ -1,6 +1,6 @@
 /-!
 # RKR-SK-4047: Universal 2BGA CSS Orthogonality, Depth-7 Schedule & Per-Code Verification
-Publisher: RKR Networks LLP (Made in India) · License: Dual (Non-Commercial Research / Commercial License — RKR Networks LLP)
+Publisher: RKR Networks LLP (Made in India) · License: CC BY-NC 4.0 (commercial use requires a license from RKR Networks LLP)
 Self-contained Lean 4 (v4.33.1) formal verification package.
 -/
 

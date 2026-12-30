@@ -1,3 +1,5 @@
+> This work is released under CC BY-NC 4.0 (free for non-commercial use with attribution). ANY commercial, enterprise, hardware, cloud, or AI/ML-training use requires the written Commercial License described below.
+
 # Commercial License — RKR Networks LLP
 
 **Rights Holder & Publisher:** RKR Networks LLP (Made in India)  
