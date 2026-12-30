@@ -1,0 +1,7 @@
+name = "rkr-sk-4047"
+version = "0.1.0"
+defaultTargets = ["RKRSK4047"]
+
+[[lean_lib]]
+name = "RKRSK4047"
+precompileModules = true

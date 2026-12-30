@@ -1,0 +1,83 @@
+RKR PROPRIETARY & DATABASE LICENSE
+Version 1.0 (RKR-PDL-1.0)
+SPDX-License-Identifier: LicenseRef-RKR-PDL-1.0
+
+Copyright (c) 2026 RKR Networks LLP (Made in India). All rights reserved worldwide.
+
+PREAMBLE
+This License governs the formal-verification source code, the code catalogs
+(the "Database"), and all accompanying files in this package (together, the
+"Materials"), published by RKR Networks LLP ("Licensor"). The Licensor asserts,
+and reserves, every right available under applicable Indian and international
+law to the fullest extent permitted, including copyright in the source code and
+compilation, and sui generis database rights in the Database. No rights are
+granted except the narrow, revocable permission expressly stated in Section 1.
+
+1. LIMITED PERMISSION (NON-COMMERCIAL VERIFICATION ONLY)
+Subject to full and continuing compliance with this License, the Licensor grants
+you a personal, non-exclusive, non-transferable, non-sublicensable, revocable
+permission, for non-commercial academic and research purposes only, to:
+  (a) view and read the Materials; and
+  (b) compile and run the formal-verification proofs locally, solely to
+      independently verify their correctness.
+This permission grants nothing beyond (a) and (b).
+
+2. RESERVATION OF ALL OTHER RIGHTS
+All rights not expressly granted in Section 1 are reserved to the Licensor to the
+maximum extent permitted by law. Without limiting the foregoing, you may NOT,
+without a prior written agreement signed by the Licensor:
+  (a) use the Materials, in whole or in part, for any commercial, enterprise,
+      production, revenue-generating, or internal-business purpose;
+  (b) reproduce, publish, distribute, mirror, or otherwise make the Materials
+      available to any third party;
+  (c) modify, adapt, translate, or create derivative works of the Materials;
+  (d) use the Materials, or any data derived from them, to train, fine-tune,
+      evaluate, or build any machine-learning or artificial-intelligence model,
+      or ingest them into any dataset or corpus;
+  (e) incorporate the Materials into, or use them to design, manufacture, or
+      operate, any hardware, software, cloud service, or product;
+  (f) extract or re-utilise all or any substantial part of the Database,
+      whether by repeated and systematic extraction or otherwise;
+  (g) sublicense, sell, rent, lease, or transfer any rights in the Materials; or
+  (h) remove, obscure, or alter any copyright, license, authorship, or
+      proprietary notice.
+
+3. ATTRIBUTION
+Any permitted use under Section 1 must retain all notices and must attribute the
+Materials to "RKR Networks LLP (Made in India)".
+
+4. COMMERCIAL LICENSE
+Any use outside Section 1 requires a separate written Commercial License from the
+Licensor. See COMMERCIAL_LICENSE.md.
+
+5. PLATFORM TERMS
+Where these Materials are hosted on a third-party platform (for example, a public
+code-hosting service), the limited rights that platform's Terms of Service require
+the Licensor to grant to its users (such as viewing and forking a public
+repository on that platform) apply only to the extent mandatory under those Terms,
+and all other restrictions in this License continue to apply.
+
+6. TERMINATION
+This License and all permissions under it terminate automatically and immediately
+upon any breach, without notice. On termination you must cease all use and destroy
+all copies in your possession or control.
+
+7. NO WARRANTY
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+8. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE LICENSOR BE LIABLE
+FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH THE
+MATERIALS OR THEIR USE.
+
+9. NO TRADEMARK RIGHTS
+This License grants no rights to use the names, logos, or trademarks of RKR
+Networks LLP.
+
+10. GOVERNING LAW
+This License is governed by the laws of India. The courts at Bengaluru,
+Karnataka, India shall have exclusive jurisdiction.
+
+For licensing inquiries: RKR Networks LLP.
